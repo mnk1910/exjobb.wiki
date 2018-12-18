@@ -35,3 +35,16 @@ _**Quality Criteria Categories**_
 4. helm
 5. Robotframework with SeleniumLibrary
 6. Selenium IDE for Chrome & Firefox
+
+## 5. Test suites
+* Backend - API
+1. Valid login as admin & user
+2. Invalid login
+3. Create user
+4. List user
+5. Delete User
+* Frontend
+1. Post a comment
+2. Access (be able to see/read) the comment as a non-logged in user
+3. Delete the comment
+4. Links working
