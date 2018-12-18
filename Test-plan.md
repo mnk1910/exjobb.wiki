@@ -22,6 +22,10 @@ _**Quality Criteria Categories**_
 * _Localizability_: How economical will it be to adapt the product for other places?
 
 
-## 2. Tools:
-
+## 2. Tools used:
+1. minikube
+2. Jenkins
+3. kubectl
+4. helm
+5. Robotframework with SeleniumLibrary
 ## 3. 
