@@ -1,25 +1,27 @@
 # Test plan
 
-## 1. * Test techniques: scenario testing, risk testing, flow testing
+## 1. Test techniques: scenario testing, risk testing, flow testing
 
-* In Scope: Quality Criteria Categories: 
-1. Compatibility: 
+## 2. In Scope
+
+**Quality Criteria Categories: **
+1. _Compatibility_: 
 * Application Compatibility
 * Resource Usage
-2. Installability: How easily can it be installed onto its target platform(s)?
-* System requirements: Does the product recognize if some necessary component is missing or insufficient?
-* Configuration: What parts of the system are affected by installation? Where are files and resources stored?
-* Uninstallation: When the product is uninstalled, is it removed cleanly?
-* Upgrades/patches: Can new modules or versions be added easily? Do they respect the existing configuration?
-* Administration: Is installation a process that is handled by special personnel, or on a special schedule?
-3. Development: How well can we create, test, and modify it?
-* Supportability: How economical will it be to provide support to users of the product?
-* Testability: How effectively can the product be tested?
-* Maintainability: How economical is it to build, fix or enhance the product?
-* Portability: How economical will it be to port or reuse the technology elsewhere?
-* Localizability: How economical will it be to adapt the product for other places?
+2. **Installability**: How easily can it be installed onto its target platform(s)?
+* _System requirements_: Does the product recognize if some necessary component is missing or insufficient?
+* _Configuration_: What parts of the system are affected by installation? Where are files and resources stored?
+* _Uninstallation_: When the product is uninstalled, is it removed cleanly?
+* _Upgrades/patches_: Can new modules or versions be added easily? Do they respect the existing configuration?
+* _Administration_: Is installation a process that is handled by special personnel, or on a special schedule?
+3. **Development**: How well can we create, test, and modify it?
+* _Supportability_: How economical will it be to provide support to users of the product?
+* _Testability_: How effectively can the product be tested?
+* _Maintainability_: How economical is it to build, fix or enhance the product?
+* _Portability_: How economical will it be to port or reuse the technology elsewhere?
+* _Localizability_: How economical will it be to adapt the product for other places?
 
 
-## 2. two
+## 2. Tools:
 
-## 3. three
+## 3. 
