@@ -3,10 +3,13 @@ Need to make a decision regarding the scope of this project:
 1. manual deployment of WP & manual testing and automated testing in Robot framework
 2. automated deployment in Jenkins with backend testing (of the API) - all done in a Jenkins pipeline
 
+***
+
 # Important events during this period period
 * hands on exploratory testing while setting up the environment
-* test techniques: scenario testing, risk testing, flow testing
-* Quality Criteria Categories: 
+* Test techniques: scenario testing, risk testing, flow testing
+
+* In Scope: Quality Criteria Categories: 
 1. Compatibility: 
 * Application Compatibility
 * Resource Usage
@@ -22,16 +25,27 @@ Need to make a decision regarding the scope of this project:
 * Maintainability: How economical is it to build, fix or enhance the product?
 * Portability: How economical will it be to port or reuse the technology elsewhere?
 * Localizability: How economical will it be to adapt the product for other places?
+
+***
+
 # Current Issues
 
+
+***
 
 # Outcome Schedule
 
 
-# Outcome Budget
+***
 
+# Outcome Budget
+N/A
+
+***
 
 # Outcome Resources
 
+
+***
 
 # Upcoming events
