@@ -1,8 +1,14 @@
 # Test plan
 
-## 1. Test techniques: scenario testing, risk testing, flow testing
+## 1. Testing scope
+1. **regression and system testing** - automated frontend tests with Robot Framework & SeleniumLibrary (possibly Selenium IDE and/or Katalon for Chrome & Firefox): login & logout, links validation aka blog pages links are working (scripted)
+2. **regression & system testing** - automated backend testing with robotframework & SeleniumLibrary: add new user, delete a previously created new user
+3. **manual testing**: blog search functionality (scripted)
+4. **exploratory testing** (hands on, unscripted and/or based on checklists) - in order to "learn" the blog's features and behaviour
 
-## 2. In Scope
+## 2. Test techniques: scenario testing, risk testing, flow testing
+
+## 3. In Scope
 
 _**Quality Criteria Categories**_
 1. **Compatibility**: 
@@ -22,15 +28,10 @@ _**Quality Criteria Categories**_
 * _Localizability_: How economical will it be to adapt the product for other places?
 
 
-## 2. Tools used:
+## 4. Tools used:
 1. minikube
 2. Jenkins
 3. kubectl
 4. helm
 5. Robotframework with SeleniumLibrary
 6. Selenium IDE for Chrome & Firefox
-## 3. Testing scope
-1. **regression and system testing** - automated frontend tests with Robot Framework & SeleniumLibrary (possibly Selenium IDE and/or Katalon for Chrome & Firefox): login & logout, links validation aka blog pages links are working (scripted)
-2. **regression & system testing** - automated backend testing with robotframework & SeleniumLibrary: add new user, delete a previously created new user
-3. **manual testing**: blog search functionality (scripted)
-4. **exploratory testing** (hands on, unscripted and/or based on checklists) - in order to "learn" the blog's features and behaviour
