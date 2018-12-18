@@ -4,8 +4,8 @@
 
 ## 2. In Scope
 
-**Quality Criteria Categories: **
-1. _Compatibility_: 
+_**Quality Criteria Categories**_
+1. **Compatibility**: 
 * Application Compatibility
 * Resource Usage
 2. **Installability**: How easily can it be installed onto its target platform(s)?
