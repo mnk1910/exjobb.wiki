@@ -28,4 +28,9 @@ _**Quality Criteria Categories**_
 3. kubectl
 4. helm
 5. Robotframework with SeleniumLibrary
-## 3. 
+6. Selenium IDE for Chrome & Firefox
+## 3. Testing scope
+1. **regression and system testing** - automated frontend tests with Robot Framework & SeleniumLibrary (possibly Selenium IDE and/or Katalon for Chrome & Firefox): login & logout, links validation aka blog pages links are working (scripted)
+2. **regression & system testing** - automated backend testing with robotframework & SeleniumLibrary: add new user, delete a previously created new user
+3. **manual testing**: blog search functionality (scripted)
+4. **exploratory testing** (hands on, unscripted and/or based on checklists) - in order to "learn" the blog's features and behaviour
