@@ -1,4 +1,4 @@
-
+monikai$ kubectl get secret --namespace default wp-k8s-wordpress -o jsonpath="{.data.wordpress-password}" | base64 --decode && echo
 
 [The Helm package manager for Kubernetes](https://docs.helm.sh/helm/)
 
